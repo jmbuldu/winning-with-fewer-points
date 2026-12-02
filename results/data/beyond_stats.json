@@ -1,0 +1,137 @@
+{
+ "players": 328,
+ "significant_q05": {
+  "n": 23,
+  "positive": 16,
+  "negative": 7
+ },
+ "sd_net_per100": 1.4303732401636697,
+ "noise_sd_net_per100": 0.9309254925717495,
+ "career_paradox": {
+  "n": 23,
+  "players": [
+   "Bernard Tomic",
+   "Fabio Fognini",
+   "Mikael Tillstrom",
+   "Feliciano Lopez",
+   "Lucas Pouille",
+   "Reilly Opelka",
+   "Tallon Griekspoor",
+   "Jurgen Melzer",
+   "Alexander Bublik",
+   "Andrei Chesnokov",
+   "Cristian Garin",
+   "Jerome Golmard",
+   "Todd Woodbridge",
+   "Jordi Arrese",
+   "Nicolas Lapentti",
+   "Jose Acasuso",
+   "Sebastian Baez",
+   "Dmitry Tursunov",
+   "Alexander Volkov",
+   "Jaime Yzaga",
+   "Mariano Zabaleta",
+   "Paul Haarhuis",
+   "Mariano Puerta"
+  ]
+ },
+ "corr_net_margin_asym": {
+  "r": 0.3272723540194061,
+  "lo": 0.2270255208098885,
+  "hi": 0.42065665309665323,
+  "p": 1.2588193077526427e-09,
+  "n": 328
+ },
+ "corr_net_close_set_win": {
+  "r": 0.29029479072571485,
+  "lo": 0.18790915888544407,
+  "hi": 0.3864392582785422,
+  "p": 8.645865517290018e-08,
+  "n": 328
+ },
+ "corr_net_pressure": {
+  "r": 0.31959298469697567,
+  "lo": 0.21887527506481813,
+  "hi": 0.4135722978559988,
+  "p": 3.180398875033543e-09,
+  "n": 328
+ },
+ "corr_net_tb_over": {
+  "r": 0.42106124569202386,
+  "lo": 0.3277113009716258,
+  "hi": 0.5062693118160528,
+  "p": 1.5838501302037015e-15,
+  "n": 328
+ },
+ "corr_net_heavy_losses": {
+  "r": 0.23498146007970444,
+  "lo": 0.12999655262255178,
+  "hi": 0.33475589236699443,
+  "p": 1.7094937109114272e-05,
+  "n": 328
+ },
+ "regression_std": {
+  "intercept": {
+   "beta": -1.8390543433918195e-17,
+   "se": 0.044185023432451474,
+   "p": 0.9999999999999997
+  },
+  "pressure": {
+   "beta": 0.34185858199876756,
+   "se": 0.0450686244338921,
+   "p": 3.542795795208505e-13
+  },
+  "tb_over": {
+   "beta": 0.3479476226024384,
+   "se": 0.0448981462772506,
+   "p": 1.197672962101112e-13
+  },
+  "margin_asym": {
+   "beta": 0.335354482973843,
+   "se": 0.04528470905806954,
+   "p": 1.1395483479999445e-12
+  },
+  "r2": 0.36551511504763334,
+  "n": 328
+ },
+ "Fabio Fognini": {
+  "matches": 774,
+  "points_won": 61624,
+  "points": 124623,
+  "p": 0.49448336181924685,
+  "wins": 396,
+  "win_rate": 0.5116279069767442,
+  "exp_win_rate": 0.47482421047859885,
+  "net": 25.98606108956448,
+  "z": 5.193595359131622,
+  "q": 6.765695718808651e-05,
+  "z_points": -3.8949653396495285,
+  "set_win": 0.5049692380501657,
+  "close_set_win": 0.5657084188911704,
+  "margin_won": 2.738519212746017,
+  "margin_lost": 3.043977055449331,
+  "heavy_losses": 0.1826003824091778,
+  "pressure": 0.00503903,
+  "tb_over": 0.0652632
+ },
+ "Roger Federer": {
+  "matches": 1437,
+  "points_won": 126271,
+  "points": 233339,
+  "p": 0.5411482863987589,
+  "wins": 1174,
+  "win_rate": 0.8169798190675017,
+  "exp_win_rate": 0.8287925351215932,
+  "net": -16.974872969729354,
+  "z": -3.032605695353236,
+  "q": 0.045955118044236604,
+  "z_points": 39.753504089963364,
+  "set_win": 0.7583892617449665,
+  "close_set_win": 0.6922310756972112,
+  "margin_won": 2.8584070796460175,
+  "margin_lost": 2.3230452674897117,
+  "heavy_losses": 0.05452674897119342,
+  "pressure": 0.00166946,
+  "tb_over": 0.0766377
+ }
+}

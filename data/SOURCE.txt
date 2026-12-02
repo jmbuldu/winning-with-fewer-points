@@ -1,0 +1,2 @@
+Data compiled by Jeff Sackmann (CC BY-NC-SA 4.0), originally at github.com/JeffSackmann/tennis_atp and tennis_slam_pointbypoint (removed Sept 2026).
+Downloaded 2026-10-05 from the archival mirror github.com/Aneeshers/tennis-sackmann-archive at commit 83733587353df8a41f2fd4f516147d5aa83f5a8d.

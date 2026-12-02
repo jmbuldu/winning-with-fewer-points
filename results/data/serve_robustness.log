@@ -1,0 +1,244 @@
+serve curve bo3: 6000000 matches
+serve curve bo5: 3000000 matches
+/Users/javier/Dropbox/04_DRAFTS/EN_REDACCION/01_The_crucial_point/code/data_analysis/rankings_stats.py:52: RuntimeWarning: invalid value encountered in divide
+  sv, rt = s[0] / s[1], s[2] / s[3]
+/Users/javier/Dropbox/04_DRAFTS/EN_REDACCION/01_The_crucial_point/code/data_analysis/stats_tools.py:21: RuntimeWarning: overflow encountered in exp
+  mu = 1 / (1 + np.exp(-(X @ b)))
+{
+ "excess_all": {
+  "matches": 96826,
+  "observed": 4530,
+  "expected_iid": 3892.057770978645,
+  "ratio_iid": 1.16390872555341,
+  "z_iid": 11.726970735160606,
+  "expected_s": 4305.733082825841,
+  "ratio_s": 1.0520856525149425,
+  "z_s": 3.937714341428844
+ },
+ "excess_bo3": {
+  "matches": 79642,
+  "observed": 3705,
+  "expected_iid": 3219.13096198541,
+  "ratio_iid": 1.1509317401970278,
+  "z_iid": 9.801440409835745,
+  "expected_s": 3583.999890207814,
+  "ratio_s": 1.0337611923825059,
+  "z_s": 2.3249594363206088
+ },
+ "excess_bo5": {
+  "matches": 17184,
+  "observed": 825,
+  "expected_iid": 672.9268089932348,
+  "ratio_iid": 1.22598771363305,
+  "z_iid": 6.787282970886308,
+  "expected_s": 721.7331926180268,
+  "ratio_s": 1.143081693398888,
+  "z_s": 4.464047950291714
+ },
+ "excess_surface_Carpet": {
+  "matches": 5702,
+  "observed": 261,
+  "expected_iid": 247.8149645361063,
+  "ratio_iid": 1.053205162523479,
+  "z_iid": 0.9567476150681423,
+  "expected_s": 283.0922399536393,
+  "ratio_s": 0.9219609836099455,
+  "z_s": -1.5085224680603897
+ },
+ "excess_surface_Clay": {
+  "matches": 31554,
+  "observed": 1360,
+  "expected_iid": 1207.5747950037965,
+  "ratio_iid": 1.1262242352414489,
+  "z_iid": 5.027261323679967,
+  "expected_s": 1297.546180208612,
+  "ratio_s": 1.048132252049285,
+  "z_s": 1.9949294239805762
+ },
+ "excess_surface_Grass": {
+  "matches": 10021,
+  "observed": 516,
+  "expected_iid": 425.02107701159446,
+  "ratio_iid": 1.2140574383465779,
+  "z_iid": 5.071818440832732,
+  "expected_s": 483.3089212622681,
+  "ratio_s": 1.0676401309794818,
+  "z_s": 1.7165200802251106
+ },
+ "excess_surface_Hard": {
+  "matches": 49549,
+  "observed": 2393,
+  "expected_iid": 2011.6469344271482,
+  "ratio_iid": 1.189572563180153,
+  "z_iid": 9.754798355275978,
+  "expected_s": 2241.785741401322,
+  "ratio_s": 1.0674525918360758,
+  "z_s": 3.68219813300264
+ },
+ "trend_given_pi_s": [
+  -0.03132270121189801,
+  0.016498672211367128,
+  -1.8984983040221586,
+  0.05763047097789397
+ ],
+ "players": {
+  "corr_net_iid_vs_serve": {
+   "r": 0.9972496519443541,
+   "lo": 0.9965827641547512,
+   "hi": 0.9977865380908658,
+   "p": 0.0,
+   "n": 328
+  },
+  "corr_conversion_iid_vs_serve": {
+   "r": 0.9978214416537667,
+   "lo": 0.9972930100678419,
+   "hi": 0.99824680864185,
+   "p": 0.0,
+   "n": 328
+  },
+  "significant_q05_serve": 14,
+  "significant_q05_iid": 23,
+  "corr_shift_with_serve_rate": {
+   "r": 0.33480581396789294,
+   "lo": 0.23503457792564583,
+   "hi": 0.42759535562168394,
+   "p": 4.943418871241222e-10,
+   "n": 328
+  },
+  "Fabio Fognini": {
+   "net_iid": 25.9861,
+   "z_iid": 5.1936,
+   "net_serve": 25.280288923860006,
+   "z_serve": 4.937670425033566,
+   "q_serve": 0.00025932108526931734,
+   "rank_serve": 2,
+   "lost_exp_s": 19.364549451206116,
+   "won_exp_s": 16.08426052734611
+  },
+  "Roger Federer": {
+   "net_iid": -16.9749,
+   "z_iid": -3.03261,
+   "net_serve": -14.584096102930822,
+   "z_serve": -2.437891198669493,
+   "q_serve": 0.11551841374008738,
+   "rank_serve": 327,
+   "lost_exp_s": 29.722708856963624,
+   "won_exp_s": 17.306804959894446
+  },
+  "John Isner": {
+   "net_iid": 23.6131,
+   "z_iid": 3.87748,
+   "net_serve": 26.55764782194457,
+   "z_serve": 3.9394355740949414,
+   "q_serve": 0.011276119216832085,
+   "rank_serve": 1,
+   "lost_exp_s": 35.84166570786243,
+   "won_exp_s": 26.284017885917862
+  },
+  "Pete Sampras": {
+   "net_iid": 11.2434,
+   "z_iid": 2.37727,
+   "net_serve": 12.84079972598141,
+   "z_serve": 2.5542151822590906,
+   "q_serve": 0.10092186464741623,
+   "rank_serve": 11,
+   "lost_exp_s": 22.790816159093524,
+   "won_exp_s": 10.950016433112113
+  },
+  "Rafael Nadal": {
+   "net_iid": 7.0367,
+   "z_iid": 1.45614,
+   "net_serve": 7.346855766593892,
+   "z_serve": 1.4508758831569528,
+   "q_serve": 0.4390718200481017,
+   "rank_serve": 36,
+   "lost_exp_s": 18.857832364514554,
+   "won_exp_s": 14.510976597920662
+  },
+  "Novak Djokovic": {
+   "net_iid": 1.49717,
+   "z_iid": 0.28778,
+   "net_serve": 2.526065519371862,
+   "z_serve": 0.4652479648855525,
+   "q_serve": 0.8373343042052241,
+   "rank_serve": 100,
+   "lost_exp_s": 22.88299549434639,
+   "won_exp_s": 16.356929974974527
+  },
+  "Ivo Karlovic": {
+   "net_iid": -4.04808,
+   "z_iid": -0.718276,
+   "net_serve": -4.006773343553387,
+   "z_serve": -0.6317065695613696,
+   "q_serve": 0.7943730558539706,
+   "rank_serve": 253,
+   "lost_exp_s": 25.797244734497013,
+   "won_exp_s": 28.8040180780504
+  },
+  "Goran Ivanisevic": {
+   "net_iid": 17.6436,
+   "z_iid": 3.64554,
+   "net_serve": 18.510259587093778,
+   "z_serve": 3.5799418400220335,
+   "q_serve": 0.01610342662941874,
+   "rank_serve": 4,
+   "lost_exp_s": 23.83430005547632,
+   "won_exp_s": 12.324040468382542
+  }
+ },
+ "top10_serve": [
+  "John Isner",
+  "Fabio Fognini",
+  "Carlos Moya",
+  "Goran Ivanisevic",
+  "Tommy Robredo",
+  "Feliciano Lopez",
+  "Kei Nishikori",
+  "Yevgeny Kafelnikov",
+  "Fernando Gonzalez",
+  "Jarkko Nieminen"
+ ],
+ "bottom10_serve": [
+  "Fernando Verdasco",
+  "Roger Federer",
+  "Nikolay Davydenko",
+  "Todd Martin",
+  "Dominik Hrbaty",
+  "Marc Kevin Goellner",
+  "Sam Querrey",
+  "Jonathan Stark",
+  "Max Mirnyi",
+  "Karen Khachanov"
+ ],
+ "regression_serve": {
+  "intercept": {
+   "beta": -9.195271716959097e-18,
+   "se": 0.04415350603280701
+  },
+  "pressure": {
+   "beta": 0.3407399003734464,
+   "se": 0.04503647709120655
+  },
+  "tb_over": {
+   "beta": 0.3618348044934748,
+   "se": 0.04486612028639017
+  },
+  "margin_asym": {
+   "beta": 0.31937656653853586,
+   "se": 0.04525240762883586
+  },
+  "r2": 0.36641995474408495
+ },
+ "ex_ante_iid": [
+  0.07642786708739985,
+  0.010641223860981154,
+  7.182244080743637,
+  6.857634888097381e-13
+ ],
+ "ex_ante_serve": [
+  0.0765124646972391,
+  0.01062607314186488,
+  7.200445891511258,
+  6.001597056802319e-13
+ ]
+}

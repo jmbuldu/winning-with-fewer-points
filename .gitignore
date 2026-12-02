@@ -1,0 +1,6 @@
+__pycache__/
+*.pyc
+.DS_Store
+data/atp/
+data/slam_pointbypoint/
+results/data/slam_points.csv
